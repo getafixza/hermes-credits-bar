@@ -1,0 +1,13 @@
+{
+  "name": "credits-bar",
+  "label": "Credits Bar",
+  "description": "Platform credit balances in the status bar — icon chips with click-through to top up. Manage platforms in Settings.",
+  "icon": "Wallet",
+  "version": "1.0.1",
+  "tab": {
+    "path": "/credits-bar",
+    "hidden": true
+  },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}

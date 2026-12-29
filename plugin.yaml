@@ -1,0 +1,11 @@
+name: credits-bar
+version: "1.0.1"
+description: "Credits Bar shows supported AI provider balances and configurable top-up links in Hermes Desktop."
+author: Chris van der Westhuizen (TreasureLight Media)
+kind: standalone
+license: MIT
+config_schema:
+  kie_api_key: {type: secret, env: KIE_API_KEY, description: "Kie.ai balance API key", required: false}
+  lovable_api_key: {type: secret, env: LOVABLE_API_KEY, description: "Lovable workspace balance API key", required: false}
+  openrouter_api_key: {type: secret, env: OPENROUTER_API_KEY, description: "OpenRouter balance API key", required: false}
+  deepseek_api_key: {type: secret, env: DEEPSEEK_API_KEY, description: "DeepSeek balance API key", required: false}
